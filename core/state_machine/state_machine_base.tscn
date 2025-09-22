@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bjam0wflwfxc7"]
+
+[ext_resource type="Script" uid="uid://bg3hy232rx5f" path="res://core/state_machine/state_machine_base.gd" id="1_y3375"]
+
+[node name="StateMachineBase" type="Node"]
+script = ExtResource("1_y3375")
